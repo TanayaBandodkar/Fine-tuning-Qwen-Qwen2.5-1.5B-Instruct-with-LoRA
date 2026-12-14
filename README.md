@@ -1,6 +1,5 @@
 # Fine-tuning-Qwen-Qwen2.5-1.5B-Instruct-with-LoRA
 
-# lora-formatter
 
 ## Description
 **lora-formatter** fine-tunes a compact, open-source language model (**`Qwen/Qwen2.5-1.5B-Instruct`**) using **LoRA (Low-Rank Adaptation)** on a free **Kaggle Tesla T4 GPU** (14.56 GB VRAM) to reliably transform messy, unstructured support tickets and meeting notes into a strict, machine-readable JSON schema.
