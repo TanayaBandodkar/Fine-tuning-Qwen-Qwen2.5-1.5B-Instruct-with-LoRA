@@ -10,10 +10,10 @@ Small language models (`1B–1.5B`) are fast and inexpensive to run, but often m
 ## System Architecture & Workflow
 
 ### Technical Architecture Diagram
-![Technical Architecture Diagram](images/technical_architecture.jpg)
+![Technical Architecture Diagram](images/technical_architecture.png)
 
 ### Non-Technical Workflow Overview
-![Simple Overview Infographic](images/simple_overview.jpg)
+![Simple Overview Infographic](images/simple_overview.png)
 
 ## Tech Stack Used
 - **Language:** Python 3.11+
