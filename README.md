@@ -7,6 +7,13 @@
 Small language models (`1B–1.5B`) are fast and inexpensive to run, but often miss required fields, drift from formatting rules, or misclassify urgency when prompted zero-shot or few-shot. By fine-tuning only `1.18%` of the model's weights (`18.46M` trainable parameters out of `1.56B`), **lora-formatter** achieves `100%` schema and task accuracy on unseen test notes while exposing a unified **LiteLLM** routing interface for seamless switching between a self-hosted LoRA endpoint and hosted APIs.
 
 ---
+## System Architecture & Workflow
+
+### Technical Architecture Diagram
+![Technical Architecture Diagram](images/technical_architecture.jpg)
+
+### Non-Technical Workflow Overview
+![Simple Overview Infographic](images/simple_overview.jpg)
 
 ## Tech Stack Used
 - **Language:** Python 3.11+
